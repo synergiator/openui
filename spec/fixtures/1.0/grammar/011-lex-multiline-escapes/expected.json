@@ -1,0 +1,31 @@
+{
+  "root": {
+    "type": "Stack",
+    "props": {
+      "children": [
+        {
+          "type": "Text",
+          "props": {
+            "text": "He said\n\"hi\""
+          }
+        },
+        {
+          "type": "Text",
+          "props": {
+            "text": "Tab\there A"
+          }
+        },
+        {
+          "type": "Text",
+          "props": {
+            "text": "back\\slash"
+          }
+        }
+      ]
+    }
+  },
+  "errors": [],
+  "unresolved": [],
+  "orphans": [],
+  "incomplete": false
+}

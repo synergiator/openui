@@ -11,3 +11,4 @@ These cases protect a client from reading the source text differently from other
 | 008-expr-precedence-and-keys | Operator precedence and associativity, optional and trailing commas, and object keys written as names, strings, numbers, `$` names (the `$` is dropped), and component names. | [1.5](../../../language.md#15-expressions) |
 | 009-member-digits-field | `m[1][0]` indexes, `o.0` reads the key "0", and `m.0` on an array plucks. | [1.5](../../../language.md#15-expressions), [3.3](../../../language.md#33-member-access-and-pluck) |
 | 010-roundtrip-tree | The rendered tree serializes to text and parses back to the same `root`. | [9.2](../../../language.md#92-serialization) |
+| 011-lex-multiline-escapes | JSON escapes still decode when a double-quoted string holds a raw newline or tab, so `\"`, `\\` and `\uXXXX` are not left as literal backslash text. | [1.3](../../../language.md#13-lexical-elements), [1.4](../../../language.md#14-statements) |

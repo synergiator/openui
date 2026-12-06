@@ -1,0 +1,5 @@
+root = Stack([a, b, c])
+a = Text("He said
+\"hi\"")
+b = Text("Tab	here \u0041")
+c = Text("back\\slash")
