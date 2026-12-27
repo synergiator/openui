@@ -10,12 +10,21 @@ export const EXAMPLES_REPO_URL = "https://github.com/thesysdev/openui/tree/main/
 
 /** Docs pages that walk through an example, keyed by its path in `examples/`. */
 const EXAMPLE_GUIDES: Record<string, string> = {
+  "agent-frameworks/google-adk": "/docs/build-agents/frameworks/google-adk",
   "agent-frameworks/langgraph-platform": "/docs/build-agents/frameworks/langgraph",
+  "agent-frameworks/mastra": "/docs/build-agents/frameworks/mastra",
   "agent-frameworks/vercel-ai-sdk": "/docs/build-agents/frameworks/vercel-ai-sdk",
   "agent-frameworks/vercel-eve": "/docs/build-agents/frameworks/vercel-eve",
-  "app-frameworks/angular": "/docs/api-reference/angular-lang",
+  "app-frameworks/angular": "/docs/openui-lang/examples/app-frameworks/angular",
+  "app-frameworks/lynx": "/docs/openui-lang/examples/app-frameworks/lynx",
+  "app-frameworks/react-native": "/docs/openui-lang/examples/app-frameworks/react-native",
+  "app-frameworks/svelte": "/docs/openui-lang/examples/app-frameworks/svelte",
+  "app-frameworks/vue": "/docs/openui-lang/examples/app-frameworks/vue",
+  "design-systems/material-ui": "/docs/openui-lang/examples/design-systems/material-ui",
   "design-systems/shadcn": "/docs/openui-lang/examples/design-systems/shadcn",
+  "harnesses/grok-build": "/docs/build-agents/frameworks/grok-build",
   "harnesses/pi": "/docs/build-agents/frameworks/pi",
+  "miscellaneous/handsontable": "/docs/openui-lang/examples/miscellaneous/handsontable",
   "miscellaneous/html-artifact": "/docs/agent/guides/open-ended-html",
   "miscellaneous/react-email": "/docs/openui-lang/examples/miscellaneous/react-email",
 };
@@ -611,6 +620,19 @@ const EXTERNAL_INTEGRATIONS: RepoExample[] = [
     category: "miscellaneous",
     sourceUrl: "https://github.com/ahsan7162/bb-plugin-dashboards",
     guideUrl: "https://muhammad-ahsan-dev.vercel.app/products/bb-dashboards",
+    logo: "https://github.com/get-bb.png",
+    logoIsDark: false,
+    runnable: false,
+    firstParty: false,
+  },
+  {
+    name: "openui-live-replies",
+    title: "OpenUI Live Replies",
+    description:
+      "A plugin for the bb agentic IDE that lets agents answer in OpenUI Lang, rendered inline in the chat reply with react-lang, with buttons and forms that send the user's answer back into the thread.",
+    category: "miscellaneous",
+    sourceUrl: "https://github.com/ahsan7162/bb-plugin-openui",
+    guideUrl: "https://muhammad-ahsan-dev.vercel.app/products/openui-live-replies",
     logo: "https://github.com/get-bb.png",
     logoIsDark: false,
     runnable: false,

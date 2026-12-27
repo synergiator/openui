@@ -497,9 +497,14 @@ A component written inside a statement resolves to its component id, such as `le
 
 ```ts
 // Reactive state binding — preferred for form inputs and $variable-bound components
+// defaultValue: what the field shows until it is set. It is the returned value until then, and
+// the form state an action sends includes it while the field is mounted. It is not written to
+// the store. It is ignored when value is given: a literal value or a bound $variable takes
+// its place.
 function useStateField(
   name: string,
   value?: unknown,
+  defaultValue?: unknown,
 ): {
   value: unknown;
   setValue: (value: unknown) => void;
@@ -511,8 +516,14 @@ function useTriggerAction(): (
   formName?: string,
   /** An evaluated action prop (ActionPlan), or a legacy { type, params } object. */
   action?: ActionPlan | { type?: string; params?: Record<string, any> },
-  /** Shapes the form state each sending step carries. It is read when that step runs. */
-  formState?: (stored: Record<string, unknown> | undefined) => Record<string, unknown> | undefined,
+  /**
+   * Shapes the form state each sending step carries. It is read when that step runs.
+   * `page` holds every stored value and the parsed program.
+   */
+  formState?: (
+    stored: Record<string, unknown> | undefined,
+    page: { values: Record<string, unknown>; program: ParseResult | null },
+  ) => Record<string, unknown> | undefined,
 ) => void | Promise<void>;
 function useIsStreaming(): boolean;
 function useIsQueryLoading(): boolean;

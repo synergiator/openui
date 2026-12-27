@@ -52,11 +52,12 @@ through `openui create --example <name>`.
 
 ### Cookbooks
 
-| Example                                                          | Demonstrates                                                                                                           | Tutorial                                                                 |
-| ---------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
-| [Conversational analytics](./cookbooks/conversational-analytics) | Formula 1 lap-time analysis with OpenUI Gateway, streamed charts, and visible tool calls                               | [Walkthrough](https://www.openui.com/cookbooks/conversational-analytics) |
-| [Document comparison](./cookbooks/document-comparison)           | Annual-report comparison with retrieval, page-cited evidence, and a customized Agent Interface                         | [Walkthrough](https://www.openui.com/cookbooks/document-comparison)      |
-| [Booking assistant](./cookbooks/booking-assistant)               | Adaptive booking forms prefilled from a request, live hotel search through an MCP server, and a summary before booking | [Walkthrough](https://www.openui.com/cookbooks/booking-assistant)        |
+| Example                                                          | Demonstrates                                                                                                                                        | Tutorial                                                                 |
+| ---------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
+| [Conversational analytics](./cookbooks/conversational-analytics) | Formula 1 lap-time analysis with OpenUI Gateway, streamed charts, and visible tool calls                                                            | [Walkthrough](https://www.openui.com/cookbooks/conversational-analytics) |
+| [Document comparison](./cookbooks/document-comparison)           | Annual-report comparison with retrieval, page-cited evidence, and a customized Agent Interface                                                      | [Walkthrough](https://www.openui.com/cookbooks/document-comparison)      |
+| [Booking assistant](./cookbooks/booking-assistant)               | Adaptive booking forms prefilled from a request, live hotel search through an MCP server, and a summary before booking                              | [Walkthrough](https://www.openui.com/cookbooks/booking-assistant)        |
+| [Illustration assistant](./cookbooks/illustration-assistant)     | Model-directed images: the model writes Query() tool calls mid-stream, and an illustration and a chart arrive as typed nodes in one composed answer | See its [README](./cookbooks/illustration-assistant/README.md)           |
 
 ### Design systems
 
@@ -81,6 +82,7 @@ through `openui create --example <name>`.
 | [HTML artifact](./miscellaneous/html-artifact)                              | Sandboxed HTML artifacts as an OpenUI capability                                                    |
 | [OpenUI x assistant-ui Dashboards](./miscellaneous/assistant-ui-dashboards) | Live dashboards of currencies, crypto, commodities, and stocks, built by an assistant-ui chat agent |
 | [React Email](./miscellaneous/react-email)                                  | Generating and previewing emails with the OpenUI React Email library                                |
+| [Slack bot](./miscellaneous/slack-bot)                                      | Interactive Slack cards streamed as Block Kit, with tool-backed queries, buttons, and form modals   |
 | [Supabase](./miscellaneous/supabase)                                        | Persisted OpenUI conversations and threads with Supabase                                            |
 
 ## Run and verify
